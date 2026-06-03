@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jr. College Resource Hub</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --light: #ecf0f1;
+            --accent: #e67e22;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background: #fff;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--secondary);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .resource-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .resource-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .resource-list a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: var(--secondary);
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary);
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Academic Resource Hub</h1>
+    <p>Your one-stop destination for Jr. College Study Materials</p>
+</header>
+
+<nav>
+    <a href="Papers.html">Study Notes</a>
+    <a href="#papers">Question Papers</a>
+    <a href="#practicals">Practicals</a>
+</nav>
+
+<div class="container">
+    
+    <h2 id="notes">📚 Study Notes</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Information Technology</h3>
+            <ul class="resource-list">
+                <li><a href="files/quize.html">Chapter 1: Advance Web Designing</a></li>
+                <li><a href="">Chapter 2: Introduction to SEO</a></li>
+                <li><a href="#">Chapter 3: Advanced JavaScript</a></li>
+                <li><a href="#">Chapter 4: Emerging Technology</a></li>
+                <li><a href="#">Chapter 5: Server Side Scripting</a></li>
+                <li><a href="#">Chapter 6: E-Commerce and E-Governance</a></li>
+            </ul>
+            <a href="#" class="btn">View All Physics</a>
+        </div>
+        <!--<div class="card">
+            <h3>Chemistry</h3>
+            <ul class="resource-list">
+                <li><a href="#">Solid State Notes</a></li>
+                <li><a href="#">Chemical Kinetics</a></li>
+            </ul>
+            <a href="#" class="btn">View All Chemistry</a>
+        </div>-->
+    </div>
+
+    <h2 id="papers" style="margin-top: 3rem;">📝 Question Papers</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Board Papers</h3>
+            <p>Download previous year board papers (2020-2024).</p>
+            <a href="#" class="btn">Download Archive</a>
+        </div>
+        <div class="card">
+            <h3>Prelim Exams</h3>
+            <p>Practice papers from top junior colleges.</p>
+            <a href="#" class="btn">View Papers</a>
+        </div>
+    </div>
+
+    <h2 id="practicals" style="margin-top: 3rem;"> Practical Manuals</h2>
+    <div class="grid">
+       <!-- <div class="card">
+            <h3>Information Technology Lab</h3>
+            <p>Step-by-step guides for all Skill Oriented Practicals.</p>
+            <a href="#" class="btn">Open Manual</a>
+        </div>-->
+        <div class="card">
+            <h3>Information Technology</h3>
+            <ul class="resource-list">
+                <li><a href="practical.html">Advanced Web Designing</a></li>
+                <li><a href="#">Advanced JavaScript</a></li>
+                <li><a href="#">Server-Side Scripting</a></li>
+            </ul>
+            <!-- <a href="#" class="btn">Get Code</a>-->
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Jr. College Portal | Knowledge is Power</p>
+</footer>
+
+</body>
+</html>
